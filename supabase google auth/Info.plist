@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UIApplicationSupportsTabbedSceneCollection</key>
+		<dict>
+			<key>BUNDLE_ID</key>
+			<string>oww.supabase-google-auth</string>
+			<key>CLIENT_ID</key>
+			<string>989501684914-ud26p11o2ko21ien22f0t4r929vs2llg.apps.googleusercontent.com</string>
+			<key>PLIST_VERSION</key>
+			<string>1</string>
+			<key>REVERSED_CLIENT_ID</key>
+			<string>com.googleusercontent.apps.989501684914-ud26p11o2ko21ien22f0t4r929vs2llg</string>
+		</dict>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneConfigurationName</key>
+					<string>Default Configuration</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+</dict>
+</plist>
